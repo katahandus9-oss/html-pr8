@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Властивість z-index</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <style type="text/css">
+    body {
+      font-family: Arial, sans-serif;
+      background-color: linen;
+      margin: 30px;
+    }
+    .stack {
+      position: relative;
+      height: 260px;
+      border: 2px solid slateblue;
+      background-color: lavender;
+      margin: 15px 0;
+    }
+    .layer1 {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      width: 180px;
+      height: 120px;
+      background-color: skyblue;
+      padding: 10px;
+      z-index: 1;
+    }
+    .layer5 {
+      position: absolute;
+      top: 55px;
+      left: 80px;
+      width: 180px;
+      height: 120px;
+      background-color: plum;
+      padding: 10px;
+      z-index: 5;
+    }
+    .layer10 {
+      position: absolute;
+      top: 90px;
+      left: 140px;
+      width: 180px;
+      height: 120px;
+      background-color: coral;
+      padding: 10px;
+      z-index: 10;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Накладання блоків (z-index: 1, 5, 10)</h1>
+  <div class="stack">
+    <div class="layer1">Блок (z-index: 1)</div>
+    <div class="layer5">Блок (z-index: 5)</div>
+    <div class="layer10">Блок (z-index: 10)</div>
+  </div>
+
+  <p><a href="../index.html">На головну</a></p>
+
+</body>
+</html>

@@ -1,0 +1,36 @@
+body {
+  background-color: #aaaaaa;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.content1 {
+  background-color: #CCCCCC;
+  padding: 0.1px;
+}
+
+.content2 {
+  background-color: #b1a555;
+  padding: 0.1px;
+}
+
+h1 {
+  color: #ffffff;
+}
+
+p {
+  background-color: #8A6655;
+}
+
+span {
+  background-color: #8ABB55;
+}
+
+span.block {
+  display: block;
+}
+
+p.string {
+  display: inline;
+}
+```[cite: 70, 71]

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Властивість position</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <style type="text/css">
+    body {
+      font-family: Arial, sans-serif;
+      background-color: linen;
+      margin: 30px;
+    }
+    .stage {
+      position: relative;
+      height: 320px;
+      border: 2px dashed gray;
+      padding: 15px;
+      background-color: lavender;
+    }
+    .pos-static {
+      position: static;
+      top: 20px;
+      left: 20px;
+      background-color: silver;
+      padding: 10px;
+      margin-bottom: 10px;
+    }
+    .pos-relative {
+      position: relative;
+      top: 15px;
+      left: 40px;
+      background-color: skyblue;
+      padding: 10px;
+      width: 260px;
+    }
+    .pos-absolute {
+      position: absolute;
+      top: 130px;
+      left: 120px;
+      background-color: salmon;
+      padding: 10px;
+      width: 260px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Позиціонування елементів (position)</h1>
+  <div class="stage">
+    <div class="pos-static">position: static (ігнорує top/left)</div>
+    <div class="pos-relative">position: relative (top: 15px; left: 40px)</div>
+    <div class="pos-absolute">position: absolute (top: 130px; left: 120px)</div>
+  </div>
+
+  <p><a href="../index.html">На головну</a></p>
+
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Властивість visibility</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <style type="text/css">
+    body {
+      font-family: Arial, sans-serif;
+      background-color: linen;
+      margin: 30px;
+    }
+    .row {
+      overflow: hidden;
+    }
+    .box {
+      width: 30%;
+      float: left;
+      margin-right: 3%;
+      padding: 15px;
+      background-color: gold;
+      border: 2px solid slateblue;
+      box-sizing: border-box;
+    }
+    .hidden-box {
+      visibility: hidden;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Приховування елементів (visibility: hidden)</h1>
+  <div class="row">
+    <div class="box">Блок 1 — видимий елемент у рядку.</div>
+    <div class="box hidden-box">Блок 2 — прихований через visibility: hidden (місце зберігається).</div>
+    <div class="box">Блок 3 — видимий елемент у рядку.</div>
+  </div>
+
+  <p style="clear: both; padding-top: 20px;"><a href="../index.html">На головну</a></p>
+
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Самостійна робота — ПР №8</title>
+  <link rel="icon" type="image/x-icon" href="../favicon.ico">
+  <style type="text/css">
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      font-size: 1em;
+      background-color: lavender;
+      color: #171717;
+    }
+    .top-bar {
+      background-color: slategray;
+      padding: 1em;
+      text-align: center;
+    }
+    .top-bar a {
+      color: #ffffff;
+      margin: 0 0.8em;
+      font-size: 1em;
+    }
+    .banner {
+      max-width: 75em;
+      height: 14em;
+      margin: 1.2em auto;
+      background-color: silver;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 1.5em;
+      box-sizing: border-box;
+    }
+    .banner-arrow {
+      font-size: 2.5em;
+      color: #ffffff;
+      z-index: 5;
+    }
+    .banner-title {
+      font-size: 1.5em;
+      color: #ffffff;
+      z-index: 2;
+    }
+    .cards {
+      max-width: 75em;
+      margin: 1.5em auto;
+      overflow: hidden;
+    }
+    .card {
+      width: 31%;
+      float: left;
+      margin-right: 3.5%;
+      background-color: linen;
+      padding: 1em;
+      box-sizing: border-box;
+      border: 1px solid gray;
+    }
+    .card:last-child {
+      margin-right: 0;
+    }
+    .card-thumb {
+      height: 6em;
+      background-color: dimgray;
+      margin-bottom: 0.8em;
+    }
+    .card p {
+      font-size: 0.9em;
+      line-height: 1.4;
+    }
+    .card-btn {
+      display: inline-block;
+      background-color: darkgray;
+      color: #ffffff;
+      padding: 0.4em 0.9em;
+      text-decoration: none;
+      font-size: 0.9em;
+    }
+    .grid-demo {
+      max-width: 75em;
+      margin: 2em auto;
+      overflow: hidden;
+    }
+    .tile {
+      width: 31%;
+      float: left;
+      margin: 0 3.5% 1.5em 0;
+      padding: 1.2em;
+      background-color: mistyrose;
+      border: 2px solid lightcoral;
+      box-sizing: border-box;
+      position: relative;
+    }
+    .tile:nth-child(3n) {
+      margin-right: 0;
+    }
+    .tile-box {
+      background-color: darkgray;
+      color: #ffffff;
+      padding: 0.8em;
+      margin-bottom: 0.6em;
+      font-size: 0.95em;
+    }
+    footer {
+      clear: both;
+      background-color: slateblue;
+      color: #ffffff;
+      text-align: center;
+      padding: 1.2em;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="top-bar">
+    <a href="../index.html">Головна</a>
+    <a href="visibility.html">Visibility</a>
+    <a href="position.html">Position</a>
+    <a href="zindex.html">Z-index</a>
+  </header>
+
+  <section class="banner">
+    <span class="banner-arrow">&lt;</span>
+    <span class="banner-title">Банер — Практична робота №8</span>
+    <span class="banner-arrow">&gt;</span>
+  </section>
+
+  <section class="cards">
+    <article class="card">
+      <div class="card-thumb"></div>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore.</p>
+      <a class="card-btn" href="../index.html">Детальніше</a>
+    </article>
+    <article class="card">
+      <div class="card-thumb"></div>
+      <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.</p>
+      <a class="card-btn" href="position.html">Детальніше</a>
+    </article>
+    <article class="card">
+      <div class="card-thumb"></div>
+      <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+      <a class="card-btn" href="zindex.html">Детальніше</a>
+    </article>
+  </section>
+
+  <section class="grid-demo">
+    <div class="tile">
+      <div class="tile-box">Lorem ipsum</div>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    </div>
+    <div class="tile">
+      <div class="tile-box">Lorem ipsum</div>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    </div>
+    <div class="tile">
+      <div class="tile-box">Lorem ipsum</div>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    </div>
+    <div class="tile">
+      <div class="tile-box">Lorem ipsum</div>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    </div>
+    <div class="tile">
+      <div class="tile-box">Lorem ipsum</div>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    </div>
+    <div class="tile">
+      <div class="tile-box">Lorem ipsum</div>
+      <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    </div>
+  </section>
+
+  <footer>
+    Автор: Khandus K | КН24, СТФК НУХТ | Дата створення: <time>01-12-2026</time>
+  </footer>
+
+</body>
+</html>
